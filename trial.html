@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    		<meta name="description" content="Dungeons & Dragons RPG Character Sheet" />
+    		<title>Dungeons & Dragons (RPG)</title>
+<style>
+        body {
+            background-color: #f0f8ff;
+            font-family: Georgia, serif;
+            display: flex;
+            flex-direction: column;
+            margin: 0;
+        }
+
+        header,
+        footer {
+            background-color: #dcdcdc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        nav a {
+            color: #00008b;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        section {
+            background-color: #e6e6fa;
+            padding: 10px;
+        }
+
+        footer a {
+            color: darkslateblue;
+        }
+
+        h1 {
+            color: darkslateblue;
+            margin: 0;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Dungeons & Dragons Character Sheet</h1>
+        <nav>
+            <ul>
+                <li><a href="#create">Create Character</a></li>
+                <li><a href="#rules">Rules</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>About the Game</h2>
+            <p><strong>Dungeons & Dragons</strong> is a fantasy tabletop role-playing game (RPG)...</p>
+        </section>
+        <section id="create">
+            <h2>Create Your Character</h2>
+            <form>
+                <input type="text" placeholder="Character Name" />
+                <input type="text" placeholder="Race" />
+                <input type="text" placeholder="Class" />
+                <textarea placeholder="Character Bio"></textarea>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+        <section id="rules">
+            <h2>Basic Rules</h2>
+            <p>Learn about dice rolls, classes, and more...</p>
+        </section>
+        <section id="resources">
+            <h2>Additional Resources</h2>
+            <p>Find PDFs, downloads, and online tools.</p>
+        </section>
+    </main>
+    <footer>
+        <a href="lk-structure-template.html" title="Go to Lion King Template">Lion King Template</a><br>
+        &copy; 2025 D&D Fan Portal
+    </footer>
+</body>
+
+</html>
